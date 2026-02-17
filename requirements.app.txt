@@ -1,0 +1,7 @@
+streamlit
+plotly
+pandas
+duckdb
+openai
+jinja2
+weasyprint

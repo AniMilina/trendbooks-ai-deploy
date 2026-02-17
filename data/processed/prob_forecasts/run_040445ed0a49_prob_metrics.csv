@@ -1,0 +1,15 @@
+source_type,theme,model,mae,rmse,mape,n_points
+report,economy,naive_last,0.0,0.0,0.0,124
+report,economy,linreg,0.0,0.0,0.0,124
+report,economy,ridge,0.0,0.0,0.0,124
+report,economy,lasso,0.0,0.0,0.0,124
+report,economy,elastic,0.0,0.0,0.0,124
+report,economy,huber,0.0,0.0,0.0,124
+report,economy,bayes_ridge,0.0,0.0,0.0,124
+report,general,naive_last,0.0,0.0,0.0,51
+report,general,linreg,0.0,0.0,0.0,51
+report,general,ridge,0.0,0.0,0.0,51
+report,general,lasso,0.0,0.0,0.0,51
+report,general,elastic,0.0,0.0,0.0,51
+report,general,huber,0.0,0.0,0.0,51
+report,general,bayes_ridge,0.0,0.0,0.0,51

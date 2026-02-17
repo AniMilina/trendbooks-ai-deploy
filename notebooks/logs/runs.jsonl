@@ -1,0 +1,4 @@
+{"run_id": "test_run_001", "started_at": "2026-02-15T13:20:58.502894", "query_text": "sanity check", "input_files": [], "keywords": [], "sources": ["local"], "status": "started", "error": null, "params": {}}
+{"run_id": "test_run_001", "started_at": "2026-02-15T13:20:58.502894", "query_text": "sanity check", "input_files": [], "keywords": [], "sources": ["local"], "status": "started", "error": null, "params": {}}
+{"run_id": "test_run_001", "started_at": "2026-02-15T13:28:53.331948", "query_text": "sanity check", "input_files": [], "keywords": [], "sources": ["local"], "status": "started", "error": null, "params": {}}
+{"run_id": "test_run_001", "started_at": "2026-02-15T13:31:39.668806", "query_text": "sanity check", "input_files": [], "keywords": [], "sources": ["local"], "status": "started", "error": null, "params": {}}

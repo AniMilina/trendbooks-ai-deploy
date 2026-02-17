@@ -1,0 +1,109 @@
+sources:
+- name: McKinsey
+  domain: www.mckinsey.com
+  weight: 1.0
+- name: BCG
+  domain: www.bcg.com
+  weight: 1.0
+- name: Bain
+  domain: www.bain.com
+  weight: 0.9
+- name: Deloitte
+  domain: www2.deloitte.com
+  weight: 0.9
+- name: PwC
+  domain: www.pwc.com
+  weight: 0.9
+- name: EY
+  domain: www.ey.com
+  weight: 0.9
+- name: KPMG
+  domain: home.kpmg
+  weight: 0.9
+- name: Accenture
+  domain: www.accenture.com
+  weight: 0.9
+- name: OECD
+  domain: www.oecd.org
+  weight: 0.8
+- name: World Bank
+  domain: www.worldbank.org
+  weight: 0.8
+- name: IMF
+  domain: www.imf.org
+  weight: 0.8
+- name: UN
+  domain: www.un.org
+  weight: 0.7
+- name: UNCTAD
+  domain: unctad.org
+  weight: 0.7
+- name: WTO
+  domain: www.wto.org
+  weight: 0.7
+- name: IEA
+  domain: www.iea.org
+  weight: 0.7
+- name: ILO
+  domain: www.ilo.org
+  weight: 0.7
+- name: WEF
+  domain: www.weforum.org
+  weight: 0.7
+- name: BIS
+  domain: www.bis.org
+  weight: 0.7
+- name: ЦБ РФ
+  domain: www.cbr.ru
+  weight: 0.9
+- name: Росстат
+  domain: rosstat.gov.ru
+  weight: 0.8
+- name: Минэкономразвития РФ
+  domain: www.economy.gov.ru
+  weight: 0.8
+- name: Минпромторг РФ
+  domain: minpromtorg.gov.ru
+  weight: 0.7
+- name: Минфин РФ
+  domain: minfin.gov.ru
+  weight: 0.7
+- name: РАНХиГС
+  domain: www.ranepa.ru
+  weight: 0.7
+- name: НИУ ВШЭ
+  domain: www.hse.ru
+  weight: 0.7
+- name: ИНП РАН
+  domain: ecfor.ru
+  weight: 0.6
+- name: ИЭП им. Гайдара
+  domain: www.iep.ru
+  weight: 0.6
+- name: ИЭФ
+  domain: inef.org
+  weight: 0.5
+- name: АРБ
+  domain: arb.ru
+  weight: 0.5
+- name: РСПП
+  domain: rspp.ru
+  weight: 0.6
+- name: ТПП РФ
+  domain: tpprf.ru
+  weight: 0.5
+- name: Сколково
+  domain: sk.ru
+  weight: 0.6
+- name: RAEX
+  domain: raex-a.ru
+  weight: 0.5
+- name: АКРА
+  domain: acra-ratings.ru
+  weight: 0.6
+- name: Эксперт РА
+  domain: raexpert.ru
+  weight: 0.6
+- name: ЦМАКП
+  domain: www.cmakp.ru
+  weight: 0.6

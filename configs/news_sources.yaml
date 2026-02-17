@@ -1,0 +1,79 @@
+sources:
+- name: BBC World
+  rss: https://feeds.bbci.co.uk/news/world/rss.xml
+  weight: 1.0
+- name: BBC Business
+  rss: https://feeds.bbci.co.uk/news/business/rss.xml
+  weight: 0.9
+- name: Reuters World
+  rss: https://feeds.reuters.com/Reuters/worldNews
+  weight: 1.0
+- name: Reuters Business
+  rss: https://feeds.reuters.com/reuters/businessNews
+  weight: 0.9
+- name: AP World
+  rss: https://apnews.com/hub/world-news?output=1
+  weight: 0.9
+- name: The Guardian World
+  rss: https://www.theguardian.com/world/rss
+  weight: 0.9
+- name: Al Jazeera
+  rss: https://www.aljazeera.com/xml/rss/all.xml
+  weight: 0.8
+- name: NYTimes World
+  rss: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+  weight: 0.9
+- name: NYTimes Business
+  rss: https://rss.nytimes.com/services/xml/rss/nyt/Business.xml
+  weight: 0.8
+- name: CNBC World
+  rss: https://www.cnbc.com/id/100003114/device/rss/rss.html
+  weight: 0.7
+- name: DW World
+  rss: https://rss.dw.com/xml/rss-en-world
+  weight: 0.7
+- name: France24
+  rss: https://www.france24.com/en/rss
+  weight: 0.7
+- name: UN News
+  rss: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+  weight: 0.6
+- name: Lenta.ru
+  rss: https://lenta.ru/rss
+  weight: 0.7
+- name: Vesti.ru
+  rss: https://www.vesti.ru/vesti.rss
+  weight: 0.7
+- name: Gazeta.ru
+  rss: https://www.gazeta.ru/export/rss/first.xml
+  weight: 0.7
+- name: MK.ru
+  rss: https://www.mk.ru/rss/index.xml
+  weight: 0.6
+- name: Российская Газета
+  rss: https://rg.ru/xml/index.xml
+  weight: 0.7
+- name: NEWSru.com
+  rss: https://rss.newsru.com/top/big/
+  weight: 0.5
+- name: RT
+  rss: https://www.rt.com/rss/
+  weight: 0.6
+- name: Meduza
+  rss: https://meduza.io/rss/all
+  weight: 0.6
+- name: TASS
+  rss: http://tass.com/rss/v2.xml
+  weight: 0.7
+- name: The Moscow Times
+  rss: https://www.themoscowtimes.com/rss/news
+  weight: 0.6
+- name: Kommersant
+  rss: https://www.kommersant.ru/RSS/main.xml
+  weight: 0.7
+- name: PravdaReport
+  rss: https://www.pravdareport.com/export.xml
+  weight: 0.4
+- name: BBC Russian
+  rss: http://wsrss.bbc.co.uk/russian/index.xml
+  weight: 0.7

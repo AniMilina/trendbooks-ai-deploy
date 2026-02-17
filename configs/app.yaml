@@ -1,0 +1,6 @@
+project:
+  name: trendbooks_ai_assistant
+paths:
+  data_dir: data
+  duckdb_path: data/warehouse.duckdb
+  log_dir: logs
